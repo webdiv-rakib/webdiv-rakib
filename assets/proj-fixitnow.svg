@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="356" viewBox="0 0 590 356" role="img" aria-label="Fix-It-Now">
+  <defs>
+    <linearGradient id="pBg_proj_fixitnow_svg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F19" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <radialGradient id="pGlow_proj_fixitnow_svg" cx="85%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="589" height="355" rx="16" fill="url(#pBg_proj_fixitnow_svg)" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="0.5" y="0.5" width="589" height="355" rx="16" fill="url(#pGlow_proj_fixitnow_svg)"/>
+  <rect x="20" y="20" width="550" height="174" rx="12" fill="#090D16" stroke="#1E293B" stroke-width="1"/>
+  <line x1="20" y1="46" x2="570" y2="46" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="36" cy="33" r="3.5" fill="#EF4444" fill-opacity="0.75"/>
+  <circle cx="49" cy="33" r="3.5" fill="#F59E0B" fill-opacity="0.75"/>
+  <circle cx="62" cy="33" r="3.5" fill="#10B981" fill-opacity="0.75"/>
+  <text x="80" y="37" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.2" fill="#94A3B8">03 / SERVICE MARKETPLACE</text>
+  <rect x="478" y="24" width="80" height="18" rx="9" fill="#34D399" fill-opacity="0.16" stroke="#34D399" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="518" y="36.2" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#34D399">● LIVE</text>
+  <rect x="38" y="62" width="160" height="114" rx="9" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="54" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#38BDF8">01 · CUSTOMER</text>
+  <text x="54" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">Book Service</text>
+  <rect x="54" y="122" width="120" height="10" rx="5" fill="#1E293B"/>
+  <rect x="54" y="140" width="94" height="10" rx="5" fill="#1E293B"/>
+  <rect x="54" y="156" width="66" height="8" rx="4" fill="#38BDF8" fill-opacity="0.55"/>
+  <rect x="215" y="62" width="160" height="114" rx="9" fill="#0F172A" stroke="#8B5CF6" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="231" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#A78BFA">02 · TECHNICIAN</text>
+  <text x="231" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">Verified Jobs</text>
+  <rect x="231" y="122" width="120" height="10" rx="5" fill="#1E293B"/>
+  <rect x="231" y="140" width="108" height="10" rx="5" fill="#1E293B"/>
+  <rect x="231" y="156" width="78" height="8" rx="4" fill="#8B5CF6" fill-opacity="0.65"/>
+  <rect x="392" y="62" width="160" height="114" rx="9" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="408" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#34D399">03 · ADMIN</text>
+  <text x="408" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">Dual Checkout</text>
+  <rect x="408" y="124" width="62" height="18" rx="5" fill="#635BFF" fill-opacity="0.22" stroke="#635BFF" stroke-opacity="0.5"/>
+  <text x="439" y="136.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" font-weight="700" fill="#C4B5FD">Stripe</text>
+  <rect x="478" y="124" width="58" height="18" rx="5" fill="#38BDF8" fill-opacity="0.18" stroke="#38BDF8" stroke-opacity="0.5"/>
+  <text x="507" y="136.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" font-weight="700" fill="#7DD3FC">SSL</text>
+  <rect x="408" y="152" width="106" height="10" rx="5" fill="#1E293B"/>
+  <text x="26" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#F8FAFC">Fix-It-Now</text>
+  <text x="564" y="230" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" fill="#38BDF8">↗</text>
+  <text x="26" y="259" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">On-demand home services booking marketplace with verified technician</text>
+  <text x="26" y="279" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">directories, 3-role dashboards, and dual Stripe + SSLCommerz checkout.</text>
+  <rect x="26.0" y="308" width="65.6" height="24" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1"/><text x="58.8" y="323.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#CBD5E1">Next.js</text>
+  <rect x="98.6" y="308" width="86.0" height="24" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1"/><text x="141.6" y="323.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#CBD5E1">TypeScript</text>
+  <rect x="191.6" y="308" width="72.4" height="24" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1"/><text x="227.8" y="323.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#CBD5E1">Tailwind</text>
+  <rect x="271.0" y="308" width="62.0" height="24" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1"/><text x="302.0" y="323.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#CBD5E1">Stripe</text>
+  <rect x="340.0" y="308" width="86.0" height="24" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1"/><text x="383.0" y="323.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#CBD5E1">SSLCommerz</text>
+</svg>

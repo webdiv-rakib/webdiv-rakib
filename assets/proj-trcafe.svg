@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="356" viewBox="0 0 590 356" role="img" aria-label="TR-Cafe">
+  <defs>
+    <linearGradient id="pBg_proj_trcafe_svg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F19" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <radialGradient id="pGlow_proj_trcafe_svg" cx="85%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="589" height="355" rx="16" fill="url(#pBg_proj_trcafe_svg)" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="0.5" y="0.5" width="589" height="355" rx="16" fill="url(#pGlow_proj_trcafe_svg)"/>
+  <rect x="20" y="20" width="550" height="174" rx="12" fill="#090D16" stroke="#1E293B" stroke-width="1"/>
+  <line x1="20" y1="46" x2="570" y2="46" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="36" cy="33" r="3.5" fill="#EF4444" fill-opacity="0.75"/>
+  <circle cx="49" cy="33" r="3.5" fill="#F59E0B" fill-opacity="0.75"/>
+  <circle cx="62" cy="33" r="3.5" fill="#10B981" fill-opacity="0.75"/>
+  <text x="80" y="37" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.2" fill="#94A3B8">01 / CLIENT PRODUCTION</text>
+  <rect x="478" y="24" width="80" height="18" rx="9" fill="#34D399" fill-opacity="0.16" stroke="#34D399" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="518" y="36.2" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#34D399">● LIVE</text>
+  <rect x="38" y="62" width="236" height="114" rx="9" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <rect x="52" y="76" width="110" height="16" rx="8" fill="#10B981" fill-opacity="0.16" stroke="#10B981" stroke-opacity="0.45"/>
+  <text x="107" y="87" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" font-weight="700" fill="#34D399">● SSE LIVE STOCK</text>
+  <text x="52" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">DIU Campus Delivery</text>
+  <text x="52" y="132" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#94A3B8">Atomic stock · 28 left</text>
+  <rect x="52" y="146" width="88" height="18" rx="5" fill="#E2136E" fill-opacity="0.2" stroke="#E2136E" stroke-opacity="0.5"/>
+  <text x="96" y="158.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" font-weight="700" fill="#F9A8D4">bKash v2</text>
+  <rect x="148" y="146" width="88" height="18" rx="5" fill="#8B5CF6" fill-opacity="0.2" stroke="#8B5CF6" stroke-opacity="0.5"/>
+  <text x="192" y="158.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" font-weight="700" fill="#C4B5FD">DIU 1Card</text>
+  <rect x="292" y="62" width="260" height="52" rx="9" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="308" y="82" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#A78BFA">4-ROLE RBAC DASHBOARDS</text>
+  <text x="308" y="100" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#CBD5E1">Admin · Staff · Rider · Customer</text>
+  <rect x="292" y="124" width="260" height="52" rx="9" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="308" y="144" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#34D399">SELF-HOSTED VPS</text>
+  <text x="308" y="162" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#CBD5E1">5 Docker Containers · Nginx SSL</text>
+  <text x="26" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#F8FAFC">TR-Cafe</text>
+  <text x="564" y="230" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" fill="#34D399">↗</text>
+  <text x="26" y="259" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">Live campus food ordering platform for Daffodil International University</text>
+  <text x="26" y="279" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">with SSE stock sync, custom meal builder, bKash v2 &amp; Docker VPS.</text>
+  <rect x="26.0" y="308" width="86.0" height="24" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1"/><text x="69.0" y="323.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#CBD5E1">Next.js 16</text>
+  <rect x="119.0" y="308" width="79.2" height="24" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1"/><text x="158.6" y="323.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#CBD5E1">Express 5</text>
+  <rect x="205.2" y="308" width="106.4" height="24" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1"/><text x="258.4" y="323.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#CBD5E1">PostgreSQL 17</text>
+  <rect x="318.6" y="308" width="65.6" height="24" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1"/><text x="351.4" y="323.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#CBD5E1">Redis 7</text>
+  <rect x="391.2" y="308" width="62.0" height="24" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1"/><text x="422.2" y="323.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#CBD5E1">Docker</text>
+  <rect x="460.2" y="308" width="72.4" height="24" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1"/><text x="496.4" y="323.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#CBD5E1">bKash v2</text>
+</svg>

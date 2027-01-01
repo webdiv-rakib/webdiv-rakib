@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="Self-hosted 5-container Docker Compose production architecture">
+  <defs>
+    <linearGradient id="tBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F19" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <pattern id="tGrid" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#64748B" fill-opacity="0.16"/>
+    </pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="249" rx="16" fill="url(#tBg)" stroke="#1E293B" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="1199" height="249" rx="16" fill="url(#tGrid)"/>
+  <path d="M10 14 H18 M14 10 V18" stroke="#475569" stroke-width="1" opacity="0.65"/>
+  <path d="M1182 14 H1190 M1186 10 V18" stroke="#475569" stroke-width="1" opacity="0.65"/>
+  <path d="M10 236 H18 M14 232 V240" stroke="#475569" stroke-width="1" opacity="0.65"/>
+  <path d="M1182 236 H1190 M1186 232 V240" stroke="#475569" stroke-width="1" opacity="0.65"/>
+  <text x="38" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.5" fill="#A78BFA">PRODUCTION TOPOLOGY  //  TRCAFE.IO</text>
+  <rect x="932" y="18" width="230" height="22" rx="11" fill="#10B981" fill-opacity="0.12" stroke="#10B981" stroke-opacity="0.4" stroke-width="1"/>
+  <circle cx="947" cy="29" r="3.5" fill="#10B981">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="959" y="32.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#34D399">5 / 5 CONTAINERS HEALTHY</text>
+  <rect x="274" y="54" width="888" height="156" rx="14" fill="#090D16" fill-opacity="0.65" stroke="#334155" stroke-dasharray="5 5" stroke-width="1.2"/>
+  <text x="292" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1.2" fill="#64748B">LINUX VPS  ·  DOCKER COMPOSE ISOLATED NETWORK</text>
+  <line x1="202" y1="132" x2="296" y2="132" stroke="#8B5CF6" stroke-width="1.8" stroke-opacity="0.65"/>
+  <path d="M472 132 H514 V104 H552" fill="none" stroke="#38BDF8" stroke-width="1.6" stroke-opacity="0.65"/>
+  <path d="M472 132 H514 V162 H552" fill="none" stroke="#A78BFA" stroke-width="1.6" stroke-opacity="0.65"/>
+  <path d="M778 162 H824 V116 H872" fill="none" stroke="#34D399" stroke-width="1.6" stroke-opacity="0.65"/>
+  <path d="M778 162 H824 V174 H872" fill="none" stroke="#F472B6" stroke-width="1.6" stroke-opacity="0.65"/>
+  <circle r="3.5" fill="#A78BFA"><animateMotion dur="2.2s" repeatCount="indefinite" path="M202,132 L296,132"/></circle>
+  <circle r="3" fill="#38BDF8"><animateMotion dur="2.6s" repeatCount="indefinite" path="M472,132 L514,132 L514,104 L552,104"/></circle>
+  <circle r="3" fill="#A78BFA"><animateMotion dur="2.1s" repeatCount="indefinite" path="M472,132 L514,132 L514,162 L552,162"/></circle>
+  <circle r="3" fill="#34D399"><animateMotion dur="2.4s" repeatCount="indefinite" path="M778,162 L824,162 L824,116 L872,116"/></circle>
+  <circle r="3" fill="#F472B6"><animateMotion dur="1.9s" repeatCount="indefinite" path="M778,162 L824,162 L824,174 L872,174"/></circle>
+  <g transform="translate(38, 92)">
+    <rect x="0" y="0" width="164" height="80" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1.2"/>
+    <text x="16" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#94A3B8">EDGE / CLIENTS</text>
+    <text x="16" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">DIU Users</text>
+    <text x="16" y="66" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#64748B">HTTPS · SSE · bKash</text>
+  </g>
+  <g transform="translate(296, 92)">
+    <rect x="0" y="0" width="176" height="80" rx="12" fill="#0F172A" stroke="#8B5CF6" stroke-opacity="0.6" stroke-width="1.2"/>
+    <text x="16" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#A78BFA">CONTAINER 01</text>
+    <text x="16" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Nginx Proxy</text>
+    <text x="16" y="66" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#94A3B8">SSL/TLS · Routing</text>
+  </g>
+  <g transform="translate(552, 82)">
+    <rect x="0" y="0" width="226" height="48" rx="10" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="16" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#38BDF8">CONTAINER 02 · :3000</text>
+    <text x="16" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">Next.js 16 (App Router)</text>
+  </g>
+  <g transform="translate(552, 140)">
+    <rect x="0" y="0" width="226" height="54" rx="10" fill="#0F172A" stroke="#A78BFA" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="16" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#A78BFA">CONTAINER 03 · :5000</text>
+    <text x="16" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">Express 5 + Prisma 7 + SSE</text>
+  </g>
+  <g transform="translate(872, 92)">
+    <rect x="0" y="0" width="268" height="48" rx="10" fill="#0F172A" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="16" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#34D399">CONTAINER 04 · PRIMARY DB</text>
+    <text x="16" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">PostgreSQL 17 + pg_dump Backups</text>
+  </g>
+  <g transform="translate(872, 150)">
+    <rect x="0" y="0" width="268" height="48" rx="10" fill="#0F172A" stroke="#F472B6" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="16" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#F472B6">CONTAINER 05 · CACHE</text>
+    <text x="16" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">Redis 7 (Tokens · Sessions)</text>
+  </g>
+  <text x="38" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#64748B">// zero-downtime updates via GitHub Actions reverse-SSH deploy + additive SQL migrations</text>
+  <text x="1162" y="232" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#94A3B8">NGINX → NEXT / EXPRESS → PG + REDIS</text>
+</svg>
